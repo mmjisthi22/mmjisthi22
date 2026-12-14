@@ -1,51 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 128" width="1200" height="128" role="img" aria-label="End of transmission. See you on the other side.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="1200" height="170" role="img" aria-label="End of transmission. See you on the other side.">
   <defs>
-    <linearGradient id="horizonLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#9e4a16" stop-opacity="0"/>
-      <stop offset="30%" stop-color="#9e4a16" stop-opacity="0.45"/>
-      <stop offset="50%" stop-color="#1a1f2b" stop-opacity="0.95"/>
-      <stop offset="70%" stop-color="#9e4a16" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#9e4a16" stop-opacity="0"/>
+    <!-- Broad warm amber atmospheric glow rising behind title -->
+    <radialGradient id="amberNebula" cx="50%" cy="96%" r="54%" fx="50%" fy="92%">
+      <stop offset="0%" stop-color="#b87a42" stop-opacity="0.3"/>
+      <stop offset="42%" stop-color="#d9c2a3" stop-opacity="0.16"/>
+      <stop offset="76%" stop-color="#d9c2a3" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#f5f2ea" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Focused bright sunrise bloom right at horizon crest -->
+    <radialGradient id="sunriseCrest" cx="50%" cy="92%" r="22%" fx="50%" fy="88%">
+      <stop offset="0%" stop-color="#8a4a18" stop-opacity="0.42"/>
+      <stop offset="48%" stop-color="#b87a42" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#f5f2ea" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Electric-cyan atmospheric planetary limb gradient -->
+    <linearGradient id="limbGrad" x1="15%" y1="50%" x2="85%" y2="50%">
+      <stop offset="0%" stop-color="#1f5a99" stop-opacity="0.1"/>
+      <stop offset="22%" stop-color="#1f5a99" stop-opacity="0.88"/>
+      <stop offset="50%" stop-color="#0d2b4d" stop-opacity="1"/>
+      <stop offset="78%" stop-color="#1f5a99" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#1f5a99" stop-opacity="0.1"/>
     </linearGradient>
+
+    <filter id="limbGlow" x="-10%" y="-80%" width="120%" height="260%">
+      <feGaussianBlur stdDeviation="4.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
     <clipPath id="endClip">
-      <rect x="0" y="0" width="1200" height="128" rx="14"/>
+      <rect x="0" y="0" width="1200" height="170" rx="14"/>
     </clipPath>
   </defs>
 
   <style>
+    .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif; }
     .mono { font-family: 'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Consolas, monospace; }
-    .pulsar {
-      animation: blink 3.2s ease-in-out infinite;
+    .horizon-pulse {
+      animation: glowPulse 5.5s ease-in-out infinite;
     }
-    @keyframes blink {
-      0%, 100% { opacity: 0.95; }
-      50% { opacity: 0.35; }
+    @keyframes glowPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.72; }
     }
     @media (prefers-reduced-motion: reduce) {
-      .pulsar { animation: none !important; }
+      .horizon-pulse { animation: none !important; }
     }
   </style>
 
   <g clip-path="url(#endClip)">
-    <rect width="1200" height="128" fill="#f6f3eb"/>
+    <rect width="1200" height="170" fill="#f5f2ea"/>
 
-    <!-- Corner brackets -->
-    <g stroke="#8c8270" stroke-width="1.2" fill="none" opacity="0.8">
-      <path d="M 20 32 L 20 20 L 32 20"/>
-      <path d="M 1168 20 L 1180 20 L 1180 32"/>
-      <path d="M 20 96 L 20 108 L 32 108"/>
-      <path d="M 1168 108 L 1180 108 L 1180 96"/>
-    </g>
+    <!-- Warm amber orbital glow & sunrise crest -->
+    <ellipse cx="600" cy="148" rx="460" ry="150" fill="url(#amberNebula)" class="horizon-pulse"/>
+    <ellipse cx="600" cy="144" rx="175" ry="52" fill="url(#sunriseCrest)" class="horizon-pulse"/>
 
-    <!-- Horizon beam & pulsar core -->
-    <line x1="140" y1="42" x2="1060" y2="42" stroke="url(#horizonLine)" stroke-width="1.6"/>
-    <circle cx="600" cy="42" r="5" fill="#f8f6f0" stroke="#9e4a16" stroke-width="1.8" class="pulsar"/>
-    <circle cx="600" cy="42" r="11" fill="none" stroke="#9e4a16" stroke-width="0.9" opacity="0.45" class="pulsar"/>
+    <!-- Centered Title & Subtitle -->
+    <text x="600" y="64" text-anchor="middle" class="title" font-size="26" font-weight="300" letter-spacing="11" fill="#151820">END OF TRANSMISSION</text>
+    <text x="600" y="95" text-anchor="middle" class="mono" font-size="11.5" letter-spacing="3.2" fill="#5e5a54">@MMJISTHI22 · SEE YOU ON THE OTHER SIDE</text>
 
-    <!-- Closing transmission text -->
-    <text x="600" y="78" text-anchor="middle" class="mono" font-size="13.5" font-weight="600" letter-spacing="3.2" fill="#15181f">END OF TRANSMISSION · SEE YOU ON THE OTHER SIDE</text>
-    <text x="600" y="102" text-anchor="middle" class="mono" font-size="10.5" letter-spacing="1.6" fill="#7a808c">MMJISTHI22 // UNIVERSITY OF MORATUWA // PANADURA, SRI LANKA // SIGNAL CLEAR</text>
+    <!-- Curved Planet Silhouette + Luminous Cyan Atmospheric Limb (exact shared curve) -->
+    <path d="M 175 178 Q 600 96 1025 178 L 1025 182 L 175 182 Z" fill="#eae5d9"/>
+    <path d="M 175 178 Q 600 96 1025 178" fill="none" stroke="url(#limbGrad)" stroke-width="6" opacity="0.45" filter="url(#limbGlow)"/>
+    <path d="M 175 178 Q 600 96 1025 178" fill="none" stroke="url(#limbGrad)" stroke-width="2.2" opacity="0.98"/>
 
-    <rect x="0.5" y="0.5" width="1199" height="127" rx="14" fill="none" stroke="#c9c1b0" stroke-width="1"/>
+    <rect x="0.5" y="0.5" width="1199" height="169" rx="14" fill="none" stroke="#cbc3b3" stroke-width="1"/>
   </g>
 </svg>
