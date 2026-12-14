@@ -38,7 +38,7 @@ I am very passionate about:
 
 👉 Developing [**Lumen AI**](https://github.com/mmjisthi22/LUMEN-AI) — a Technology-Based Learning Management System powered by React, Express & MySQL 🎓
 
-👉 Exploring **Applied AI, Cloud Functions, Realtime Architectures & Production Auth Systems** ⚡
+👉 Exploring **Applied AI, Cloud Functions & Production Auth Systems** ⚡
 
 👉 Studying **BIT @ University of Moratuwa** & building practical full-stack projects 🌱
 
@@ -53,9 +53,9 @@ I am very passionate about:
 ### GitHub Stats 🧙‍♂️
 
 <p align="center">
-  <img height="140" src="https://github-readme-stats.vercel.app/api?username=mmjisthi22&show_icons=true&theme=tokyonight&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=56d364&text_color=c9d1d9&count_private=false" alt="Jisthi's GitHub Stats" />
-  <img height="140" src="https://streak-stats.demolab.com/?user=mmjisthi22&theme=tokyonight&background=0d1117&border=30363d&ring=56d364&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&dates=8b949e" alt="Jisthi's GitHub Streak" />
-  <img height="140" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mmjisthi22&layout=compact&theme=tokyonight&bg_color=0d1117&border_color=30363d&title_color=58a6ff&text_color=c9d1d9" alt="Most Used Languages" />
+  <img height="112" src="https://github-readme-stats.vercel.app/api?username=mmjisthi22&show_icons=true&disable_animations=true&theme=tokyonight&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=56d364&text_color=c9d1d9&count_private=false" alt="Jisthi's GitHub Stats" />
+  <img height="112" src="https://streak-stats.demolab.com/?user=mmjisthi22&theme=tokyonight&background=0d1117&border=30363d&ring=56d364&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&dates=8b949e" alt="Jisthi's GitHub Streak" />
+  <img height="112" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mmjisthi22&layout=compact&disable_animations=true&theme=tokyonight&bg_color=0d1117&border_color=30363d&title_color=58a6ff&text_color=c9d1d9" alt="Most Used Languages" />
 </p>
 
 ### Skills 🌱
@@ -68,10 +68,10 @@ I am very passionate about:
 **Languages**
 <p>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logoColor=white" alt="SQL" />
 </p>
 
 **Frontend & UI**
@@ -94,7 +94,7 @@ I am very passionate about:
   <img src="https://img.shields.io/badge/Appwrite-FD366E?style=for-the-badge&logo=appwrite&logoColor=white" alt="Appwrite" />
   <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logoColor=white" alt="SQL Server" />
 </p>
 
 **Testing & Developer Tools**
@@ -114,20 +114,20 @@ I am very passionate about:
 
 <br />
 
-- **[HireHive — AI-Based Job-Seeking & Recruitment Platform](https://github.com/mmjisthi22/HIREHIVE-AI-BASED-JOBSEEKING-APPLICATION)**
-  Full-stack recruitment platform with dedicated Candidate, Employer, and RBAC Admin portals, a 7-stage realtime hiring pipeline, private resume storage, analytics charts, and a 4-tab **AI Career Studio** (Skill Gap Analyzer, ATS Resume Analyzer, Explainable Recommendations & AI Career Assistant).
+- **[HireHive — AI-Based Job-Seeking & Recruitment Platform](https://github.com/mmjisthi22/HIREHIVE-AI-BASED-JOBSEEKING-APPLICATION)**<br />
+  Full-stack recruitment platform with dedicated Candidate, Employer, and RBAC Admin portals, a 7-stage realtime hiring pipeline, private resume storage, analytics charts, and a 4-tab **AI Career Studio** (Skill Gap Analyzer, ATS Resume Analyzer, Explainable Recommendations & AI Career Assistant).<br />
   `React 19` `Vite 7` `Tailwind CSS v4` `Appwrite` `Node.js Cloud Functions` `DeepSeek AI` `Chart.js` `Vitest`
 
-- **[Lumen AI — Technology-Based Learning Management System](https://github.com/mmjisthi22/LUMEN-AI)**
-  Modern full-stack Learning Management System featuring module management, rich-text course modals, materials upload, and a clean dark-mode interface.
+- **[Lumen AI — Technology-Based Learning Management System](https://github.com/mmjisthi22/LUMEN-AI)**<br />
+  Modern full-stack Learning Management System featuring module management, rich-text course modals, materials upload, and a clean dark-mode interface.<br />
   `React 19` `Vite 8` `Tailwind CSS v4` `shadcn/ui` `Framer Motion` `Node.js` `Express 5` `MySQL` `Supabase`
 
-- **[Production Authentication System (SaaS Ready)](https://github.com/mmjisthi22/AUTHENTICATION-SYSTEM)**
-  Secure authentication starter with Google & GitHub OAuth, Zod schema validation, real-time password strength checks, email verification, password recovery, protected routes, and profile management.
+- **[Production Authentication System (SaaS Ready)](https://github.com/mmjisthi22/AUTHENTICATION-SYSTEM)**<br />
+  Secure authentication starter with Google & GitHub OAuth, Zod schema validation, real-time password strength checks, email verification, password recovery, protected routes, and profile management.<br />
   `React 19` `Vite` `Tailwind CSS v4` `shadcn/ui` `Supabase Auth` `React Hook Form` `Zod`
 
-- **[Zore Library Management System](https://github.com/mmjisthi22/ZORE-LIBRARY-MANAGEMENT-SYSTEM-)**
-  Windows desktop Library Management System featuring secure user authentication, complete CRUD operations, and a modern desktop UI.
+- **[Zore Library Management System](https://github.com/mmjisthi22/ZORE-LIBRARY-MANAGEMENT-SYSTEM-)**<br />
+  Windows desktop Library Management System featuring secure user authentication, complete CRUD operations, and a modern desktop UI.<br />
   `C#` `.NET WinForms` `SQL Server LocalDB` `Guna UI`
 
 </details>
