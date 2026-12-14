@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-hero-dark.svg">
-  <img alt="JISTHI SSHMM: Full-Stack &amp; AI Developer building scalable React web apps that solve real-world problems. Cinematic title card: a black hole whose accretion disk is drawn from 28 contributions, one particle per day." src="./assets/singularity-hero-light.svg" width="100%">
+  <img alt="JISTHI SSHMM: Full-Stack &amp; AI Developer building scalable React web apps that solve real-world problems. Cinematic title card: a black hole whose accretion disk is drawn from 27 contributions in the last 12 months." src="./assets/singularity-hero-light.svg" width="100%">
 </picture>
 </p>
 
@@ -29,7 +29,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-telemetry-dark.svg">
-  <img alt="Mission telemetry for Jisthi: active on GitHub since 2025, 28 total contributions (22 in the last 12 months), 5 public repositories, 2-day current streak, 2 stars earned." src="./assets/singularity-telemetry-light.svg" width="100%">
+  <img alt="Mission telemetry for Jisthi: active on GitHub since 2025, 27 contributions in the last 12 months, 5 public repositories, 2-day current streak, 4 stars earned." src="./assets/singularity-telemetry-light.svg" width="100%">
 </picture>
 </p>
 
@@ -48,13 +48,13 @@
 #### Flight log
 
 - `MSN-01` **[HIREHIVE-AI-BASED-JOBSEEKING-APPLICATION](https://github.com/mmjisthi22/HIREHIVE-AI-BASED-JOBSEEKING-APPLICATION)** · AI-powered job-seeking and recruitment platform with Candidate, Employer & RBAC Admin portals, 7-stage realtime hiring pipeline, and a 4-tab AI Career Studio.  
-  <sub>JavaScript · React 19 · Appwrite · DeepSeek AI</sub>
+  <sub>JavaScript · React 19 · Appwrite · DeepSeek AI · ★ 1</sub>
 - `MSN-02` **[LUMEN-AI](https://github.com/mmjisthi22/LUMEN-AI)** · Technology-based Learning Management System featuring module management, rich-text course modals, materials upload, and a dark-mode interface.  
   <sub>JavaScript · React 19 · Express 5 · MySQL · ★ 1</sub>
 - `MSN-03` **[AUTHENTICATION-SYSTEM](https://github.com/mmjisthi22/AUTHENTICATION-SYSTEM)** · Production-ready SaaS authentication system with Google & GitHub OAuth, Zod validation, real-time password strength checks, and protected route guards.  
   <sub>JavaScript · React 19 · Supabase Auth · ★ 1</sub>
 - `MSN-04` **[ZORE-LIBRARY-MANAGEMENT-SYSTEM-](https://github.com/mmjisthi22/ZORE-LIBRARY-MANAGEMENT-SYSTEM-)** · Windows Forms desktop Library Management System with secure user authentication, full CRUD operations, and modern Guna UI styling.  
-  <sub>C# · .NET WinForms · SQL Server LocalDB</sub>
+  <sub>C# · .NET WinForms · SQL Server LocalDB · ★ 1</sub>
 
 <p align="center">
 <picture>
