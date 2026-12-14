@@ -4,7 +4,7 @@
 
 <p align="center">
   <img src="./assets/banner.png" alt="Scenic anime nature banner" width="100%" />
-</p>
+</p> 
 
 <p align="center">
   <b>On a journey to build meaningful software and keep growing every day...</b>
