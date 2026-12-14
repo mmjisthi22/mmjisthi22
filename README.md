@@ -45,6 +45,48 @@
 
 </details>
 
+#### Skills
+
+<sub>**Languages**</sub>
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-161b22?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/C%23-161b22?style=for-the-badge&logo=dotnet&logoColor=56D364" alt="C#" />
+  <img src="https://img.shields.io/badge/HTML5-161b22?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-161b22?style=for-the-badge&logo=css3&logoColor=58A6FF" alt="CSS3" />
+  <img src="https://img.shields.io/badge/SQL-161b22?style=for-the-badge&logoColor=F4B961" alt="SQL" />
+</p>
+
+<sub>**Frontend &amp; UI**</sub>
+<p>
+  <img src="https://img.shields.io/badge/React_19-161b22?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React 19" />
+  <img src="https://img.shields.io/badge/Vite-161b22?style=for-the-badge&logo=vite&logoColor=9D8CFF" alt="Vite" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-161b22?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/React_Router-161b22?style=for-the-badge&logo=reactrouter&logoColor=F44250" alt="React Router" />
+  <img src="https://img.shields.io/badge/shadcn%2Fui-161b22?style=for-the-badge&logo=shadcnui&logoColor=FFFFFF" alt="shadcn/ui" />
+  <img src="https://img.shields.io/badge/Framer_Motion-161b22?style=for-the-badge&logo=framer&logoColor=58A6FF" alt="Framer Motion" />
+  <img src="https://img.shields.io/badge/Chart.js-161b22?style=for-the-badge&logo=chartdotjs&logoColor=FF6384" alt="Chart.js" />
+  <img src="https://img.shields.io/badge/Zod-161b22?style=for-the-badge&logo=zod&logoColor=58A6FF" alt="Zod" />
+  <img src="https://img.shields.io/badge/.NET_WinForms-161b22?style=for-the-badge&logo=dotnet&logoColor=A78BFA" alt=".NET WinForms" />
+</p>
+
+<sub>**Backend, Cloud &amp; Databases**</sub>
+<p>
+  <img src="https://img.shields.io/badge/Node.js-161b22?style=for-the-badge&logo=nodedotjs&logoColor=56D364" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express.js-161b22?style=for-the-badge&logo=express&logoColor=FFFFFF" alt="Express.js" />
+  <img src="https://img.shields.io/badge/Appwrite-161b22?style=for-the-badge&logo=appwrite&logoColor=FD366E" alt="Appwrite" />
+  <img src="https://img.shields.io/badge/Supabase-161b22?style=for-the-badge&logo=supabase&logoColor=3ECF8E" alt="Supabase" />
+  <img src="https://img.shields.io/badge/MySQL-161b22?style=for-the-badge&logo=mysql&logoColor=58A6FF" alt="MySQL" />
+  <img src="https://img.shields.io/badge/SQL_Server-161b22?style=for-the-badge&logoColor=F97316" alt="SQL Server" />
+</p>
+
+<sub>**Testing &amp; Tools**</sub>
+<p>
+  <img src="https://img.shields.io/badge/Vitest-161b22?style=for-the-badge&logo=vitest&logoColor=A3E635" alt="Vitest" />
+  <img src="https://img.shields.io/badge/ESLint-161b22?style=for-the-badge&logo=eslint&logoColor=818CF8" alt="ESLint" />
+  <img src="https://img.shields.io/badge/Git-161b22?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
+</p>
+
 #### Flight log
 
 - `MSN-01` **[HIREHIVE-AI-BASED-JOBSEEKING-APPLICATION](https://github.com/mmjisthi22/HIREHIVE-AI-BASED-JOBSEEKING-APPLICATION)** · AI-powered job-seeking and recruitment platform with Candidate, Employer & RBAC Admin portals, 7-stage realtime hiring pipeline, and a 4-tab AI Career Studio.  
