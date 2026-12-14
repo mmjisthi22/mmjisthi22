@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 128" width="1200" height="128" role="img" aria-label="End of transmission. See you on the other side.">
+  <defs>
+    <linearGradient id="horizonLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9e4a16" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#9e4a16" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#1a1f2b" stop-opacity="0.95"/>
+      <stop offset="70%" stop-color="#9e4a16" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#9e4a16" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="endClip">
+      <rect x="0" y="0" width="1200" height="128" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Consolas, monospace; }
+    .pulsar {
+      animation: blink 3.2s ease-in-out infinite;
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 0.95; }
+      50% { opacity: 0.35; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pulsar { animation: none !important; }
+    }
+  </style>
+
+  <g clip-path="url(#endClip)">
+    <rect width="1200" height="128" fill="#f6f3eb"/>
+
+    <!-- Corner brackets -->
+    <g stroke="#8c8270" stroke-width="1.2" fill="none" opacity="0.8">
+      <path d="M 20 32 L 20 20 L 32 20"/>
+      <path d="M 1168 20 L 1180 20 L 1180 32"/>
+      <path d="M 20 96 L 20 108 L 32 108"/>
+      <path d="M 1168 108 L 1180 108 L 1180 96"/>
+    </g>
+
+    <!-- Horizon beam & pulsar core -->
+    <line x1="140" y1="42" x2="1060" y2="42" stroke="url(#horizonLine)" stroke-width="1.6"/>
+    <circle cx="600" cy="42" r="5" fill="#f8f6f0" stroke="#9e4a16" stroke-width="1.8" class="pulsar"/>
+    <circle cx="600" cy="42" r="11" fill="none" stroke="#9e4a16" stroke-width="0.9" opacity="0.45" class="pulsar"/>
+
+    <!-- Closing transmission text -->
+    <text x="600" y="78" text-anchor="middle" class="mono" font-size="13.5" font-weight="600" letter-spacing="3.2" fill="#15181f">END OF TRANSMISSION · SEE YOU ON THE OTHER SIDE</text>
+    <text x="600" y="102" text-anchor="middle" class="mono" font-size="10.5" letter-spacing="1.6" fill="#7a808c">MMJISTHI22 // UNIVERSITY OF MORATUWA // PANADURA, SRI LANKA // SIGNAL CLEAR</text>
+
+    <rect x="0.5" y="0.5" width="1199" height="127" rx="14" fill="none" stroke="#c9c1b0" stroke-width="1"/>
+  </g>
+</svg>

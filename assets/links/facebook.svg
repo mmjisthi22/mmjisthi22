@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="106" height="28" viewBox="0 0 106 28" role="img" aria-label="Facebook">
+  <rect x="0.5" y="0.5" width="105" height="27" rx="6" fill="#0d1117" stroke="#2c3647" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="3" height="27" rx="1.5" fill="#1877f2"/>
+  <g transform="translate(12, 6.5)"><circle cx="7.5" cy="7.5" r="7" fill="#1877f2"/><path d="M8.6 14.3 V9.1 h1.7 l0.3-2 H8.6 V5.9 c0-0.6 0.2-1 1-1 h1 V3.2 c-0.2 0-0.9-0.1-1.6-0.1 -1.6 0-2.6 1-2.6 2.7 v1.3 H4.7 v2 h1.7 v5.2 z" fill="#ffffff"/></g>
+  <text x="33" y="18.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Consolas, monospace" font-size="11.5" font-weight="500" fill="#e6edf3">Facebook</text>
+</svg>

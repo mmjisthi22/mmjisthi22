@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="218" height="28" viewBox="0 0 218 28" role="img" aria-label="jisthi.sshmm@hotmail.com">
+  <rect x="0.5" y="0.5" width="217" height="27" rx="6" fill="#0d1117" stroke="#2c3647" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="3" height="27" rx="1.5" fill="#f4b961"/>
+  <g transform="translate(12, 6.5)"><rect x="0.5" y="2" width="14" height="11" rx="2" fill="none" stroke="#f4b961" stroke-width="1.4"/><path d="M1.2 3.2 L7.5 8.2 L13.8 3.2" fill="none" stroke="#f4b961" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="33" y="18.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Consolas, monospace" font-size="11.5" font-weight="500" fill="#e6edf3">jisthi.sshmm@hotmail.com</text>
+</svg>
