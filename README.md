@@ -52,7 +52,7 @@
   <img src="https://img.shields.io/badge/JavaScript-161b22?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
   <img src="https://img.shields.io/badge/C%23-161b22?style=for-the-badge&logo=dotnet&logoColor=56D364" alt="C#" />
   <img src="https://img.shields.io/badge/HTML5-161b22?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-161b22?style=for-the-badge&logo=css3&logoColor=58A6FF" alt="CSS3" />
+  <img src="https://img.shields.io/badge/CSS3-161b22?style=for-the-badge&logo=css&logoColor=58A6FF" alt="CSS3" />
   <img src="https://img.shields.io/badge/SQL-161b22?style=for-the-badge&logoColor=F4B961" alt="SQL" />
 </p>
 
